@@ -1,5 +1,6 @@
 ### **Clash Royale APK 100455000 Unlimited Money**
 Unlimited Money, Gems, Troops, and All Cards Unlocked
+
 [Clash Royale](https://oneapks.com/apps/clash-royale): High-Speed Battles, Abundant Fun:  
 
 About the mobile card battle game , Clash Royale. It’s from Supercell, the team behind the popular game , Clash of Clans. You play as troops or defend as a father in Clash Royale against real people in fast matches, and you need to win, so use the best cards and sly moves.
